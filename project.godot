@@ -1,0 +1,7 @@
+config_version=5
+
+[application]
+
+config/name="Servidor Favela Real"
+run/main_scene="res://servidor.tscn"
+run/max_fps=60
